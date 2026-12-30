@@ -1,55 +1,26 @@
-# Shopify E-Commerce UI (Showcase)
+<img src="images/category-cards-1.jpg" alt="Category cards for spices, herbs, teas, oils and vinegars, with the teas card open" width="100%">
 
-Bu repo, Shopify üzerinde geliştirilen özel bir e-ticaret sitesinde
-kullanılan **modern kategori kartları** bileşeninin vitrin (showcase)
-amaçlı paylaşımıdır.
+# Category cards for a Shopify store
 
-Gerçek proje; ticari, müşteri gizliliği ve güvenlik nedenleriyle
-private tutulmaktadır.
+**Five product families, and every one of them a tap away.**
 
----
+A shopper looking for winter tea should not have to open the menu, then teas, then scroll. We designed a section for a store that sells spices, herbs, teas and oils, where each category opens in place and shows what is inside it.
 
-## 🎯 Bu Bileşen Ne Yapar?
+## How it behaves
 
-- Kategori kartlarını **tek satır modern grid** yapısında gösterir
-- Her kart içinde **alt kategori açılır/kapanır**
-- Hover, transition ve mikro animasyonlar içerir
-- Mobil, tablet ve desktop için **responsive** tasarlanmıştır
-- Shopify **Liquid + CSS + Vanilla JS** ile yazılmıştır
+- All categories stand side by side in one row
+- A card opens where it is, without loading a new page
+- Sub-categories lead straight to their collections
+- Separate layouts for desktop, tablet and phone
 
----
+<img src="images/category-cards-2.jpg" alt="The same category cards, closed" width="100%">
 
-## 🧩 Demo Code (Safe)
+## The code
 
-> Gerçek projeden esinlenilmiş, güvenli vitrin kodu
-
-- `sections/modern-category-cards.liquid`
-  - Kategori kartları
-  - Açılır alt kategori sistemi
-  - Hover & animasyonlar
-  - Vanilla JS toggle logic
+[`sections/modern-category-cards.liquid`](sections/modern-category-cards.liquid) is a single Shopify section written in Liquid, CSS and plain JavaScript, with no app and no library to install. It is a sample with placeholder images, so the collection names need to be replaced with your own.
 
 ---
 
-## 🛠️ Kullanılan Teknolojiler
+**Do you have a store that almost does what you need?** [Show us the part that doesn't](https://eskizstudio.com.tr/en/contact) and we will design it.
 
-- Shopify Liquid
-- HTML / CSS
-- Vanilla JavaScript
-- Responsive Grid
-- UX-focused animations
-
----
-## 📸 Screenshots
-
-### Modern Category Cards – Closed State
-![Category Cards UI](https://github.com/beratoprak/shopify-ecommerce-showcase/blob/main/sections/IMAGE%202026-01-06%2000:16:00.jpg?raw=true)
-
-### Modern Category Cards – Expanded State
-![Expanded Category Cards UI](https://github.com/beratoprak/shopify-ecommerce-showcase/blob/main/sections/IMAGE%202026-01-06%2000:16:07.jpg?raw=true)
-
-## ⚠️ Not
-
-Bu repo **çalışır bir Shopify teması değildir**.  
-Ama kod mantığını, component yapısını ve UI yaklaşımını
-net şekilde göstermeyi amaçlar.
+<sub>Designed and built by <a href="https://eskizstudio.com.tr/en">Eskiz Studio</a>.</sub>
