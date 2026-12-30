@@ -21,6 +21,6 @@ A shopper looking for winter tea should not have to open the menu, then teas, th
 
 ---
 
-**Do you have a store that almost does what you need?** [Show us the part that doesn't](https://eskizstudio.com.tr/en/contact) and we will design it.
+**Do you have a store that almost does what you need?** [Show us the part that doesn't](https://www.upwork.com/freelancers/~01173dcceb88afa222) and we will design it.
 
-<sub>Designed and built by <a href="https://eskizstudio.com.tr/en">Eskiz Studio</a>.</sub>
+<sub>Designed and built by Eskiz Studio.</sub>
